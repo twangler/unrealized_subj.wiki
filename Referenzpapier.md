@@ -1,1 +1,3 @@
-//Link
+Während die Behandlung nicht-realisierter Subjekte und Objekte im Ansatz von Angeli et al. lediglich ein Schritt in der Segmentierung von Äußerungen in wiederum logisch vollständige Sätze und die nachfolgende Extraktion von Relationen aus diesen Teilsätzen darstellt, soll in dieser Arbeit der umgekehrte Ansatz - die Nutzung von existierenden Relationstripeln als Trainingsdaten für die Erkennung von nicht-realisierten Argumenten - im Fokus stehen.  
+
+[Angeli et al.](http://nlp.stanford.edu/pubs/2015angeli-openie.pdf)
