@@ -8,5 +8,5 @@ Parser, RBGParser, Yei und Zhang (MIT)
 Tagger, MarMot, Müller et al.  
 [CIS LMU](http://cistern.cis.lmu.de/marmot/)  
 
-OpenIE, ReVerb, Fader et al.
+OpenIE, ReVerb, Fader et al.  
 [GitHub](https://github.com/knowitall/reverb)
