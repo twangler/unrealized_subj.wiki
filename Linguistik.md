@@ -20,5 +20,12 @@ Koordination
 Ellipse
 
 
+![](http://imgur.com/VXn03f9)
+
+
+![](http://imgur.com/NhGBVl2)
+
+
+![](http://imgur.com/IC7Zv0h)
 
 Partizipien
