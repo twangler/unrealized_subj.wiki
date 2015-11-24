@@ -1,6 +1,11 @@
 _Nicht-Realisierte Subjekte im Deutschen sind in folgenden Konstruktionen beobachtbar:_
 
 
+(imgur-Album bei Fehlfunktion: http://imgur.com/a/d9LET)
+
+
+
+
 Infintivkonstruktionen (mit "zu")
 
 
